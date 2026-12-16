@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b66">
+  <meta name="description" content="Jharna Xerox & Printing – send your printout and xerox order through WhatsApp.">
+  <title>Jharna Xerox & Printing</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">J</div>
+    <div><strong>JHARNA</strong><span>XEROX & PRINTING</span></div>
+    <a class="call-link" href="tel:9885979805" aria-label="Call Jharna">Call</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">QUICK • SIMPLE • CONVENIENT</p>
+      <h1>Your documents.<br><em>Printed with care.</em></h1>
+      <p>Send your printout or xerox requirements on WhatsApp. We’ll confirm the price and collection time.</p>
+      <a class="primary-btn" href="#order">Place an order <span>→</span></a>
+      <div class="hero-note">No online payment required • Price confirmed before printing</div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><p class="eyebrow">OUR SERVICES</p><h2>What do you need?</h2></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">▤</div><h3>B&W Xerox</h3><p>Single or multiple-page photocopies.</p></article>
+        <article class="service-card"><div class="service-icon">▧</div><h3>Colour Printout</h3><p>Colour document printing.</p></article>
+        <article class="service-card"><div class="service-icon">A4</div><h3>A4 Printout</h3><p>Print your PDF and documents.</p></article>
+        <article class="service-card"><div class="service-icon">▣</div><h3>Bulk Printing</h3><p>Ask us about bulk quantity orders.</p></article>
+        <article class="service-card"><div class="service-icon">▥</div><h3>Scanning</h3><p>Document scanning requests.</p></article>
+        <article class="service-card"><div class="service-icon">✎</div><h3>Other Work</h3><p>Contact us for other printing needs.</p></article>
+      </div>
+    </section>
+
+    <section class="section order-section" id="order">
+      <div class="section-heading"><p class="eyebrow">WHATSAPP ORDER</p><h2>Tell us what to print</h2><p>Fill in the details. WhatsApp will open with your order message.</p></div>
+      <form id="orderForm">
+        <label for="customer">Your name</label>
+        <input id="customer" name="customer" placeholder="Enter your name" required>
+        <label for="service">Select service</label>
+        <select id="service" name="service" required>
+          <option value="">Choose a service</option>
+          <option>B&W Xerox</option><option>Colour Printout</option><option>A4 Printout</option>
+          <option>Bulk Printing</option><option>Scanning</option><option>Other</option>
+        </select>
+        <label for="quantity">Approximate quantity / pages</label>
+        <input id="quantity" name="quantity" placeholder="Example: 25 pages">
+        <label for="details">Instructions</label>
+        <textarea id="details" name="details" rows="3" placeholder="Example: A4, single side, black & white"></textarea>
+        <label for="document">Choose document (optional)</label>
+        <input id="document" name="document" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png">
+        <p class="small-help">After WhatsApp opens, attach your selected document in the chat. The file is not uploaded by this website.</p>
+        <button class="primary-btn submit-btn" type="submit">Send order on WhatsApp <span>→</span></button>
+      </form>
+    </section>
+
+    <section class="contact-card">
+      <p class="eyebrow">VISIT OR CONTACT US</p>
+      <h2>Jharna Xerox & Printing</h2>
+      <p>Chudi Bazar</p>
+      <a href="tel:9885979805">9885979805</a>
+      <a class="whatsapp-link" href="https://wa.me/919885979805" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+      <p class="small-help">Please ask us for current rates. Prices are confirmed on request.</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Jharna Xerox & Printing</footer>
+  <script src="app.js"></script>
+</body>
+</html>

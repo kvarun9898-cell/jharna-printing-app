@@ -1,0 +1,13 @@
+{
+  "name": "Jharna Xerox & Printing",
+  "short_name": "Jharna Print",
+  "description": "Order xerox and printouts from Jharna through WhatsApp.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#123b66",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
